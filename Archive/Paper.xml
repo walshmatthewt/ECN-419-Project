@@ -1,0 +1,756 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Walsh, Matthew T</LastAuthor>
+  <Created>2025-03-31T22:54:45Z</Created>
+  <LastSaved>2025-03-31T22:55:52Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>17080</WindowHeight>
+  <WindowWidth>28040</WindowWidth>
+  <WindowTopX>680</WindowTopX>
+  <WindowTopY>740</WindowTopY>
+  <ActiveSheet>1</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Borders>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <Borders>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:Family="Swiss"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s64">
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <Font ss:FontName="Calibri" x:Family="Swiss"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s66">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:Family="Swiss"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s68">
+   <Font ss:FontName="Calibri" x:Family="Swiss"/>
+   <NumberFormat/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="2" ss:ExpandedRowCount="119" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultColumnWidth="55" ss:DefaultRowHeight="14">
+   <Column ss:AutoFitWidth="0" ss:Width="72"/>
+   <Column ss:AutoFitWidth="0" ss:Width="58"/>
+   <Row ss:Index="2">
+    <Cell ss:StyleID="s62"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">(1)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">VARIABLES</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">employ</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s62"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">payroll</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">0.00622***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(0.000174)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">firms</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">-34.16***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(0.731)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">estabs</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">37.05***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(0.753)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">2.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">41,852</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,723)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">3.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">20,879</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,686)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">4.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">74,797**</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,741)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">5.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">-48,765</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(42,756)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">6.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">24,838</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,758)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">7.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">26,981</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,687)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">8.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">16,172</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,680)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">9.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">17,533</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,659)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">10.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">228,148***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(39,162)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">11.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">80,250**</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,893)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">12.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">23,104</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,660)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">13.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">28,090</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,697)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">14.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">21,479</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,665)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">15.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">110,282***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(38,059)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">16.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">89,676**</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,782)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">17.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">31,674</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,682)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">18.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">47,590</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,712)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">19.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">34,009</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,719)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">20.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">51,539</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,917)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">21.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">115,457***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(34,087)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">22.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">55,679</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,721)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">23.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">9,877</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,663)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">24.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">44,685</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(65,336)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">25.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">26,826</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(65,275)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">26.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">53,123</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,771)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">27.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">27,111</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,685)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">28.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">7,206</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,662)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">29.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">60,566</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,970)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">30.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">12,639</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,659)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">31.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">29,328</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,667)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">32.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">24,349</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,660)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">33.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">100,372***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,924)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">34.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">21,789</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,665)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">35.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">64,729*</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,669)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">36.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">116,435***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(39,745)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">37.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">131,491***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(38,022)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">38.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">23,533</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,707)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">39.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">14,902</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,711)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">40.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">128,656***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(38,065)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">41.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">30,925</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,659)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">42.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">70,545*</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,726)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">43.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">17,963</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,659)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">44.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">70,712*</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,771)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">45.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">145,113***</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(39,421)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">46.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">74,571**</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,676)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">47.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">23,502</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,816)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">48.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">17,168</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,659)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">49.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">-5,932</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,803)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">50.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">88,390**</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,739)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">51.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">6,882</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,668)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">52.state_new</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">6,113</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(37,659)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Constant</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">-11,919</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">(26,632)</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Observations</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">2,295</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">R-squared</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">0.985</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Standard errors in parentheses</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*** p&lt;0.01, ** p&lt;0.05, * p&lt;0.1</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+   <x:ProtectedObjects>False</x:ProtectedObjects>
+   <x:ProtectedScenarios>False</x:ProtectedScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Sheet2">
+  <Table ss:ExpandedColumnCount="1" ss:ExpandedRowCount="58" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultColumnWidth="55" ss:DefaultRowHeight="14">
+   <Row>
+    <Cell><Data ss:Type="String"> payroll |   .0062235   .0001739    35.79   0.000     .0058825    .0065645</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">       firms |  -34.16397   .7306561   -46.76   0.000     -35.5968   -32.73113</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">      estabs |   37.04674   .7534721    49.17   0.000     35.56917    38.52432</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">             |</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">   state_new |</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         AL  |   41852.33   37723.01     1.11   0.267    -32123.38      115828</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         AR  |   20878.55      37686     0.55   0.580     -53024.6    94781.69</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         AZ  |   74797.39   37740.88     1.98   0.048       786.63    148808.2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         CA  |  -48765.41   42755.68    -1.14   0.254    -132610.3    35079.49</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         CO  |   24838.42   37757.95     0.66   0.511    -49205.82    98882.66</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         CT  |   26981.21   37687.42     0.72   0.474    -46924.71    100887.1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         DC  |   16172.09   37679.52     0.43   0.668    -57718.34    90062.52</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         DL  |   17533.43   37659.25     0.47   0.642    -56317.24     91384.1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         FL  |     228148   39161.92     5.83   0.000     151350.5    304945.4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         GA  |   80250.26    37893.4     2.12   0.034     5940.406    154560.1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         HI  |   23103.83   37659.98     0.61   0.540    -50748.28    96955.93</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         IA  |   28089.75   37696.84     0.75   0.456    -45834.64    102014.1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         ID  |   21478.82   37664.88     0.57   0.569    -52382.89    95340.53</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         IL  |   110281.6   38058.81     2.90   0.004      35647.4    184915.8</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         IN  |   89675.81   37781.73     2.37   0.018     15584.95    163766.7</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         KA  |   31673.99   37681.73     0.84   0.401    -42220.76    105568.7</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         KY  |   47590.48   37711.54     1.26   0.207    -26362.74    121543.7</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         LA  |   34009.48   37718.76     0.90   0.367    -39957.89    107976.9</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         MA  |   51538.84   37917.38     1.36   0.174    -22818.04    125895.7</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         MC  |   115457.4   34086.97     3.39   0.001     48612.05    182302.8</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         MD  |   55678.64   37720.52     1.48   0.140     -18292.2    129649.5</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         ME  |   9876.759   37662.75     0.26   0.793    -63980.77    83734.29</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         MI  |   44685.49   65335.94     0.68   0.494    -83439.83    172810.8</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         MN  |   26825.75   65274.86     0.41   0.681    -101179.8    154831.3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         MO  |   53123.19   37771.14     1.41   0.160    -20946.91    127193.3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         MS  |   27111.21   37685.19     0.72   0.472    -46790.34    101012.8</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         MT  |   7206.272   37662.26     0.19   0.848    -66650.32    81062.86</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         NC  |   60565.74   37970.36     1.60   0.111    -13895.03    135026.5</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         ND  |   12638.98    37658.7     0.34   0.737    -61210.61    86488.57</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         NE  |   29327.63   37666.92     0.78   0.436    -44538.08    103193.3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         NH  |   24348.59   37659.83     0.65   0.518    -49503.23     98200.4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         NJ  |   100372.3   37924.35     2.65   0.008     26001.79    174742.9</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         NM  |   21789.29   37664.64     0.58   0.563    -52071.95    95650.52</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         NV  |   64729.32   37668.82     1.72   0.086    -9140.137    138598.8</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         NY  |   116435.4   39744.98     2.93   0.003     38494.51    194376.2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         OH  |   131490.8   38022.28     3.46   0.001     56928.26    206053.4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         OK  |    23533.2   37706.57     0.62   0.533    -50410.27    97476.67</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         OR  |   14901.53   37710.72     0.40   0.693    -59050.09    88853.15</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         PA  |   128655.6   38064.82     3.38   0.001     54009.62    203301.7</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         RI  |   30924.56   37659.45     0.82   0.412    -42926.52    104775.6</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         SC  |   70544.89   37725.81     1.87   0.062    -3436.317    144526.1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         SD  |   17963.24   37659.22     0.48   0.633    -55887.38    91813.87</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         TN  |   70711.62   37770.76     1.87   0.061     -3357.74      144781</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         TX  |   145112.9   39420.71     3.68   0.000     67807.95    222417.8</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         UT  |   74571.31   37675.82     1.98   0.048     688.1493    148454.5</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         VA  |   23501.59   37816.26     0.62   0.534    -50656.99    97660.17</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         VT  |   17168.39   37658.59     0.46   0.649       -56681    91017.77</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         WA  |  -5932.427   37802.77    -0.16   0.875    -80064.56     68199.7</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         WI  |   88389.91   37738.94     2.34   0.019     14382.96    162396.9</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         WV  |   6881.894   37668.29     0.18   0.855    -66986.51     80750.3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">         WY  |   6113.247    37658.7     0.16   0.871    -67736.35    79962.84</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">             |</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">       _cons |  -11918.84   26632.17    -0.45   0.655    -64145.16    40307.47</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Margin="0.3"/>
+    <Footer x:Margin="0.3"/>
+    <PageMargins x:Bottom="0.75" x:Left="0.7" x:Right="0.7" x:Top="0.75"/>
+   </PageSetup>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>13</ActiveRow>
+     <ActiveCol>7</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
